@@ -51,3 +51,8 @@ python packer/pack_submission.py main/output/submission_latest.csv \
     --candidates dataset/test.csv.gz \
     --output main/output/submission_top10.txt
 ```
+
+# Результаты
+При Использовании catboost модели были получены метрики NDCG на 
+- val  = 0.296766
+- test = 0.297144
